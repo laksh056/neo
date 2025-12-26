@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "IMNEO Destroyer By Akash",
+  "version": "1.1",
+  "description": "Persistently allows external paste and prevents sites from blocking tab/window switching on paruluniversity844.examly.io",
+  "author": "Made by Akashdeep (@akashdeep)",
+  "permissions": [],
+  "host_permissions": [
+    "https://paruluniversity844.examly.io/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://paruluniversity844.examly.io/*"],
+      "js": ["content-script.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
